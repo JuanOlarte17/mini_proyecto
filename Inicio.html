@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Inicio</title></head>
+<body>
+  <h1>Bienvenido <span id="nombre"></span></h1>
+  <button id="salir">Cerrar sesión</button>
+
+  <h2>Formulario (15 campos)</h2>
+  <form id="formDatos">
+    <p>Nombres: <input type="text" name="nombres"></p>
+    <p>Apellidos: <input type="text" name="apellidos"></p>
+    <p>Tipo de documento: <input type="text" name="tipoDocumento"></p>
+    <p>Número de documento: <input type="text" name="documento"></p>
+    <p>Fecha de nacimiento: <input type="date" name="fechaNacimiento"></p>
+    <p>Género: <input type="text" name="genero"></p>
+    <p>Correo: <input type="text" name="correo"></p>
+    <p>Teléfono: <input type="text" name="telefono"></p>
+    <p>Dirección: <input type="text" name="direccion"></p>
+    <p>Ciudad: <input type="text" name="ciudad"></p>
+    <p>Departamento: <input type="text" name="departamento"></p>
+    <p>Ocupación: <input type="text" name="ocupacion"></p>
+    <p>Nivel educativo: <input type="text" name="nivelEducativo"></p>
+    <p>Estado civil: <input type="text" name="estadoCivil"></p>
+    <p>Empresa: <input type="text" name="empresa"></p>
+    <button type="submit">Guardar</button>
+  </form>
+  <p id="mensaje" style="color:red"></p>
+
+  <h2>Registros guardados</h2>
+  <table border="1" cellpadding="4" id="tabla"></table>
+
+  <script src="Js/inicio.js"></script>
+</body>
+</html>
