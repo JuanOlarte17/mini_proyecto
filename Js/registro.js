@@ -36,5 +36,5 @@ form.addEventListener('submit', function (e) {
 
   usuarios.push({ nombre: nombre.value, correo: correo.value, clave: clave.value });
   localStorage.setItem('usuarios', JSON.stringify(usuarios));
-  window.location.href = 'Index.html';
+  window.location.href = 'index.html';
 });

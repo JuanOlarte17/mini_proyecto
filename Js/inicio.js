@@ -1,13 +1,13 @@
 // ----- Sesión -----
 const sesion = JSON.parse(localStorage.getItem('sesion'));
 if (!sesion) {
-  window.location.href = 'Index.html';
+  window.location.href = 'index.html';
 } else {
   document.querySelector('#nombre').textContent = sesion.nombre;
 }
 document.querySelector('#salir').addEventListener('click', function () {
   localStorage.removeItem('sesion');
-  window.location.href = 'Index.html';
+  window.location.href = 'index.html';
 });
 
 // ----- FormData -----
